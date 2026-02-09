@@ -3,9 +3,9 @@ title: LLFormer - Low-Light Image Enhancement
 emoji: 🌟
 colorFrom: blue
 colorTo: green
-sdk: streamlit
-sdk_version: "1.54.0"
-app_file: app.py
+sdk: gradio
+sdk_version: "4.19.0"
+app_file: app_gradio.py
 pinned: false
 license: mit
 ---
